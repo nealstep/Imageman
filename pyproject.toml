@@ -3,7 +3,7 @@ name = "imageman"
 version = "0.1.0"
 description = ""
 authors = [
-    {name = "Neal Stephenson",email = "neal@bakerst.org"}
+    {name = "Neal Stephenson",email = "nealstep@gmail.com"}
 ]
 readme = "README.md"
 requires-python = ">=3.12"
